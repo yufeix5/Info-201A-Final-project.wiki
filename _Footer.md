@@ -1,0 +1,1 @@
+[Project link](https://lexixia.shinyapps.io/Info-201A-Final-project-1/) - [Technical Report](https://github.com/yufeix5/Info-201A-Final-project/blob/master/project%20proposal.md)
